@@ -1,0 +1,13 @@
+PLANIFICACIÓN DE LA ITERACIÓN 1
+1. ¿Qué 2 tareas del backlog harías primero?
+- Historia 1: Registrar una incidencia de forma anónima.
+- Historia 2: Consultar el listado de reportes por parte del equipo.
+2. ¿Por qué son las más importantes?
+Porque constituyen la base de todo el sistema de veeduría. Si los ciudadanos no pueden registrar el problema y el equipo no puede ver lo que se ha registrado,
+no tiene sentido tener alertas automáticas o estados de seguimiento. Es el flujo mínimo para que el proyecto tenga valor real.
+3. ¿Qué significa para ti que una tarea esté "terminada"?
+Significa que la funcionalidad cumple con los requisitos esperados, es segura para el usuario y está lista para ser desplegada sin que rompa el sistema actual.
+Criterios de Terminado (Definition of Done):
+- El código funciona correctamente en el entorno de desarrollo local.
+- Se realizaron pruebas para validar que no acepta campos vacíos ni expone datos sensibles.
+- El código está limpio, documentado y guardado en el repositorio de Git.
