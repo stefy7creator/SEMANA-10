@@ -1,0 +1,11 @@
+HISTORIAS DE USUARIO - PROYECTO DE VEEDURÍA CIUDADANA
+
+[ALTA PRIORIDAD]
+1. Como ciudadano quiero registrar una incidencia de forma anónima para dejar evidencia de un problema comunitario sin temor a represalias.
+2. Como miembro del equipo de veeduría quiero consultar el listado de reportes para hacer seguimiento y organizar las revisiones.
+
+[MEDIA PRIORIDAD]
+3. Como coordinador del equipo quiero recibir una alerta automática en Telegram cada vez que se cree un nuevo reporte para asignarlo rápidamente.
+
+[BAJA PRIORIDAD]
+4. Como ciudadano quiero ver un estado simple de mi reporte (recibido/en revisión/resuelto) para saber si se está gestionando el caso.
